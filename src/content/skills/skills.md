@@ -1,3 +1,11 @@
+#### Leadership & Verification
+- Engineering Management: Managing a flight software verification and validation team, including release priorities, work assignment, and one-on-ones.
+- Verification Planning: Defining test coverage, bench assignments, and deadlines for each flight software build.
+- Hardware-in-the-Loop Testing: Open- and closed-loop tests on engineering models and hardware-in-the-loop benches.
+- Software-in-the-Loop Testing: Regression suites that run flight software against simulation in continuous integration.
+- Root Cause Analysis: Tracing anomalies in mechanisms, attitude control, and telemetry from bench data to a verified fix.
+- Requirements Verification: Formal verification reports backed by test data from flight-like hardware.
+
 #### Programming Languages
 - C/C++: Extensive experience developing flight software and embedded applications on real-time targets.
 - Python: Proficient in test automation, hardware-in-the-loop infrastructure, and tooling for embedded systems.
@@ -40,6 +48,7 @@
 - I2C: Proficient in implementing I2C communication for sensor interfacing.
 - UART: Extensive experience in serial communication using UART.
 - SPI: Skilled in using SPI for high-speed data transfer in embedded systems.
+- CCSDS: CFDP file transfer and space data link framing over spacecraft radio links.
 - CAN: Experienced in Controller Area Network communication for spacecraft and automotive applications.
 - BLE: Implemented Bluetooth Low Energy communication for IoT devices.
 - MQTT: Utilized MQTT for lightweight messaging in IoT applications.
@@ -68,6 +77,5 @@
 - Version Control: Git and GitLab, including multi-repo submodule workflows, submodule pins, release tagging, and merge-conflict resolution.
 - Code Review & CI: Merge request / pull request review workflows and GitLab CI on distributed teams.
 - Ticketing: Jira-driven ticket workflows, from intake and triage through closure.
-- Requirements Verification: Formal verification reports and test reporting against customer requirements.
 - Test Campaigns: Planning and running campaigns across simulation and engineering-model hardware benches; authoring procedures and runbooks.
 - Agile/Scrum: Sprint planning and cross-team engineering coordination.

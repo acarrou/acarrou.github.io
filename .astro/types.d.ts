@@ -195,6 +195,13 @@ declare module 'astro:content' {
   collection: "jobs";
   data: any
 } & { render(): Render[".md"] };
+"job-0.5-intuitive-engineer.md": {
+	id: "job-0.5-intuitive-engineer.md";
+  slug: "job-05-intuitive-engineer";
+  body: string;
+  collection: "jobs";
+  data: any
+} & { render(): Render[".md"] };
 "job-1-nexus.md": {
 	id: "job-1-nexus.md";
   slug: "job-1-nexus";

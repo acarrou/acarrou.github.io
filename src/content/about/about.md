@@ -1,14 +1,14 @@
 ---
 title: about
 name: "Adrien Carrou"
-designation: "Staff Software Development Engineer"
+designation: "Flight Software Verification Manager"
 location: Bay Area, CA / Reno, NV
 email: "adriencarrou@gmail.com"
 ---
 
-I'm a Staff Software Development Engineer at Intuitive Machines, where I work on spacecraft flight software and the test campaigns that prove it out. I hold a B.S. in Computer Engineering from San José State University and an M.S. in Electrical and Computer Engineering from Johns Hopkins University.
+I'm the Flight Software Verification Manager at Intuitive Machines, where I lead the team that verifies and validates spacecraft flight software and still write flight code myself. I hold a B.S. in Computer Engineering from San José State University and an M.S. in Electrical and Computer Engineering from Johns Hopkins University.
 
-My day to day is C/C++ on a cFS/FreeRTOS flight computer, covering mechanism control, timing, radio link, and sensor interfaces. I'm the flight software point of contact for payload and customer integration requests, and I carry each one from Jira ticket through verification report. I also plan and run test campaigns across simulation and engineering model hardware, coordinating test, simulation, GNC, and mechanical engineers and writing the procedures and runbooks they execute from. Before Intuitive Machines I built Python test automation pipelines for satellite flight software verification at Maxar Technologies.
+On the management side I set priorities for each release, define test coverage, bench assignments and deadlines for every flight software build, and coordinate test inputs with GNC, systems engineering, and ground software teams. On the engineering side my day to day is still C/C++ on a cFS/FreeRTOS flight computer, covering mechanism control, timing, radio link, and sensor interfaces, along with root cause analysis of anomalies found on engineering models and hardware in the loop benches. I joined Intuitive Machines as a Software Development Engineer, was promoted to Staff, and then moved into this role. Along the way I closed nine customer requirements with formal verification reports and took an onboard file compression feature from first estimate through hardware verification. Before Intuitive Machines I built Python test automation pipelines for satellite flight software verification at Maxar Technologies.
 
 My background is wider than flight software. I've designed multilayer PCBs, built FPGA acquisition logic on Xilinx and Intel platforms, and integrated sensors across most of the major microcontroller families. That hardware side carries into Nexus Analytica, the company I founded to build multispectral and hyperspectral imaging systems, where I lead firmware and hardware development. I also spent two years on Astraeus Library, an open source project that published hands on resources for learning embedded avionics without needing access to a lab.
 
